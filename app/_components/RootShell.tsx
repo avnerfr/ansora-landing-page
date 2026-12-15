@@ -3,6 +3,7 @@ import Script from "next/script";
 import { Heebo, Inter } from "next/font/google";
 import type { Lang } from "../_content/content";
 import "../landing.css";
+import "../home.css";
 
 const heebo = Heebo({ subsets: ["hebrew", "latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-heebo", display: "swap" });
 const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-inter", display: "swap" });

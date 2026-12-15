@@ -10,6 +10,7 @@
     "start": "npx serve out"
   },
   "dependencies": {
+    "@aws-sdk/client-ses": "^3.1190.0",
     "next": "^16.4.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

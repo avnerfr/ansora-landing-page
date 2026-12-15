@@ -20,7 +20,7 @@ const pad = (n: number) => String(n).padStart(2, "0");
    pops in, the arcs draw themselves, then a soft "signal" pulse runs from the
    dot outward through the arcs and into two faint echo arcs beyond the mark.
    Geometry: arcs share the dot's centre (110,300) and span ±46°. */
-const SignalLogo = ({ className = "" }: { className?: string }) => (
+export const SignalLogo = ({ className = "" }: { className?: string }) => (
   <svg className={`sig ${className}`} viewBox="0 0 500 600" fill="none" aria-hidden="true">
     <path className="sig-echo sig-echo-2" d="M 544.2 -149.6 A 625 625 0 0 1 544.2 749.6" />
     <path className="sig-echo sig-echo-1" d="M 446.9 -48.9 A 485 485 0 0 1 446.9 648.9" />

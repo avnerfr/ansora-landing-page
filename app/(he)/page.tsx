@@ -1,5 +1,5 @@
-import { Landing } from "../_components/Landing";
+import { Home } from "../_components/Home";
 
 export default function Page() {
-  return <Landing lang="he" />;
+  return <Home />;
 }

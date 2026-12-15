@@ -11,7 +11,7 @@ export type Content = {
   nav: {
     skip: string;
     /** Section tabs in the top bar, in page order. `id` is the section's anchor. */
-    tabs: { id: string; label: string }[];
+    tabs: { id: string; label: string; /** Further section ids that keep this tab highlighted. */ also?: string[] }[];
     /** The highlighted tab that jumps to the launch offer. */
     launch: string;
     other: string;
