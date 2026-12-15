@@ -68,26 +68,18 @@
   .na-list span { background: #fff; border: 1px solid #d3e3ea; border-radius: 999px; padding: 2px 12px; font-size: .9rem; }
 }
 
-/* ── hero: a page from this week's plan ── */
-.hm .week {
-  background: #fff; border: 1px solid #dde8ee; border-radius: 16px; padding: 26px 26px 20px; display: grid; gap: 18px;
+/* ── hero: "sounds familiar?" card ── */
+.hm .familiar {
+  background: #fff; border: 1px solid #dde8ee; border-radius: 20px; padding: 30px 28px; display: grid; gap: 20px;
   box-shadow: 0 1px 0 rgb(11 35 84 / .06), 0 40px 80px -40px rgb(11 35 84 / .35);
 
-  .week-h { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding-bottom: 14px; border-bottom: 1px solid var(--line-h); }
-  .week-h b { font-weight: 700; font-size: 1.2rem; color: var(--navy-h); }
-  .tag-ex { font-size: .8rem; color: var(--ink-3); }
-  .quote { border-inline-start: 3px solid var(--coral); padding: 2px 16px 2px 0; display: grid; gap: 6px; }
-  .quote .src { font-size: .8rem; color: var(--ink-3); }
-  .quote .en { direction: ltr; text-align: left; font-size: .9rem; color: var(--ink-3); font-style: italic; line-height: 1.5; }
-  .quote .he { font-size: 1.18rem; line-height: 1.45; font-weight: 500; }
-  .ideas { display: grid; }
-  .idea { display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--line-h); }
-  .idea .k { font-size: .82rem; font-weight: 600; color: var(--ink-2); display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; min-width: 5.2em; }
-  .idea .k::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--kc); }
-  .k-con { --kc: var(--k-con); } .k-pro { --kc: var(--k-pro); } .k-eng { --kc: var(--k-eng); }
-  .idea p { font-size: .97rem; line-height: 1.5; }
-  .idea small { display: block; color: var(--ink-3); font-size: .82rem; margin-top: 2px; }
-  .week-f { font-size: .85rem; color: var(--ink-3); padding-top: 14px; border-top: 1px solid var(--line-h); }
+  h2 { margin: 0; font-size: 1.5rem; font-weight: 700; color: var(--navy-h); }
+  ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 18px; }
+  li { position: relative; padding-inline-start: 46px; font-size: 1.08rem; line-height: 1.55; min-height: 32px; }
+  li::before {
+    content: ""; position: absolute; inset-inline-start: 0; top: 0; width: 32px; height: 32px; border-radius: 50%;
+    background: var(--navy-h) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 18px no-repeat;
+  }
 }
 
 /* ── why the business gets stuck ── */

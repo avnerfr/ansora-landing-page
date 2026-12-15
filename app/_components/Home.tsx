@@ -95,28 +95,13 @@ export function Home() {
               </p>
             </div>
 
-            <aside className="week" aria-label={c.hero.week.aria}>
-              <div className="week-h">
-                <b>{c.hero.week.title}</b>
-              </div>
-              <div className="quote">
-                <span className="src">{c.hero.week.quoteSrc}</span>
-                <p className="he">{c.hero.week.quoteHe}</p>
-              </div>
-              <div className="ideas">
-                {c.hero.week.ideas.map((i) => (
-                  <div className="idea" key={i.text}>
-                    <span className={`k k-${i.kind}`}>{i.label}</span>
-                    <p>
-                      {i.text}
-                      <small>{i.src}</small>
-                    </p>
-                  </div>
+            <aside className="familiar" aria-label={c.hero.familiar.title}>
+              <h2>{c.hero.familiar.title}</h2>
+              <ul>
+                {c.hero.familiar.points.map((t) => (
+                  <li key={t}>{t}</li>
                 ))}
-              </div>
-              <div className="week-f">
-                <span>{c.hero.week.footer}</span>
-              </div>
+              </ul>
             </aside>
           </div>
         </section>
