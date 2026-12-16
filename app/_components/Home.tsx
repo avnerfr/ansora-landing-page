@@ -81,9 +81,6 @@ export function Home() {
               <p className="lead">{c.hero.lead}</p>
               <div className="ctas">
                 <Book />
-                <a className="link" href="#system">
-                  {c.hero.how}
-                </a>
               </div>
               <p className="notalone">
                 <b>{c.hero.notAlone.strong}</b>
@@ -110,7 +107,6 @@ export function Home() {
         <section id="changed" className="bg-white">
           <div className="wrap split">
             <div className="split-head">
-              <p className="kicker">{c.stuck.kicker}</p>
               <h2>{c.stuck.title}</h2>
             </div>
             <div>
@@ -139,7 +135,6 @@ export function Home() {
             </div>
             <SystemDiagram c={c.system} />
             <div className="soul">
-              <span className="pill">{c.system.soulPill}</span>
               <p>{c.system.soulText}</p>
             </div>
           </div>
@@ -242,7 +237,6 @@ export function Home() {
         <section id="promise" className="promise-sec">
           <div className="wrap split">
             <div className="split-head">
-              <p className="kicker">{c.promise.kicker}</p>
               <h2>{c.promise.title}</h2>
               <p className="lead">{c.promise.lead}</p>
             </div>
@@ -324,7 +318,6 @@ export function Home() {
             <img src="/landing-assets/logo.png" alt="" className="lp-logo-mark" />
             <span>Ansora</span>
           </a>
-          <p>{c.footer.tagline}</p>
         </div>
       </footer>
     </div>
