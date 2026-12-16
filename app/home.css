@@ -70,7 +70,7 @@
 
 /* ── hero: rotating customer messages, WhatsApp look ── */
 .hm .wa {
-  background: #fafafa url("/landing-assets/v2/wa-bg.jpg") top center / 420px auto; border: 1px solid #e3e3e3; border-radius: 20px; padding: 22px 20px 14px; display: grid; gap: 12px;
+  background: #0b2354 url("/landing-assets/v2/wa-bg-blue.jpg") top center / 420px auto; border: 1px solid #0b2354; border-radius: 20px; padding: 22px 20px 14px; display: grid; gap: 12px;
   box-shadow: 0 1px 0 rgb(11 35 84 / .06), 0 40px 80px -40px rgb(11 35 84 / .35);
 
   .wa-stack { display: grid; align-items: center; }
@@ -90,8 +90,8 @@
   .wa-empty-out { width: 58%; justify-self: end; background: #d9fdd3; }
   .wa-dots { display: flex; justify-content: center; }
   .wa-dots button { width: 24px; height: 24px; border: 0; padding: 0; background: none; cursor: pointer; display: grid; place-items: center; }
-  .wa-dots button::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: rgb(11 35 84 / .25); }
-  .wa-dots button[aria-current="true"]::before { background: var(--navy-h); }
+  .wa-dots button::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: rgb(255 255 255 / .4); }
+  .wa-dots button[aria-current="true"]::before { background: #fff; }
 }
 
 /* ── why the business gets stuck ── */
