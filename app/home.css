@@ -68,18 +68,30 @@
   .na-list span { background: #fff; border: 1px solid #d3e3ea; border-radius: 999px; padding: 2px 12px; font-size: .9rem; }
 }
 
-/* ── hero: "sounds familiar?" card ── */
-.hm .familiar {
-  background: #fff; border: 1px solid #dde8ee; border-radius: 20px; padding: 30px 28px; display: grid; gap: 20px;
+/* ── hero: rotating customer messages, WhatsApp look ── */
+.hm .wa {
+  background: #fafafa url("/landing-assets/v2/wa-bg.jpg") top center / 420px auto; border: 1px solid #e3e3e3; border-radius: 20px; padding: 22px 20px 14px; display: grid; gap: 12px;
   box-shadow: 0 1px 0 rgb(11 35 84 / .06), 0 40px 80px -40px rgb(11 35 84 / .35);
 
-  h2 { margin: 0; font-size: 1.5rem; font-weight: 700; color: var(--navy-h); }
-  ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 18px; }
-  li { position: relative; padding-inline-start: 46px; font-size: 1.08rem; line-height: 1.55; min-height: 32px; }
-  li::before {
-    content: ""; position: absolute; inset-inline-start: 0; top: 0; width: 32px; height: 32px; border-radius: 50%;
-    background: var(--navy-h) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 18px no-repeat;
+  .wa-stack { display: grid; align-items: center; }
+  .wa-msg {
+    grid-area: 1 / 1; margin: 0; position: relative; background: #fff; color: #111b21; border-radius: 12px; border-start-start-radius: 0;
+    padding: 12px 14px 6px; box-shadow: 0 1px 1px rgb(11 20 26 / .13);
+    opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .5s, transform .5s, visibility .5s;
   }
+  .wa-msg.on { opacity: 1; visibility: visible; transform: none; }
+  .wa-msg::before {
+    content: ""; position: absolute; top: 0; inset-inline-start: -8px; border-top: 10px solid #fff; border-inline-start: 8px solid transparent;
+  }
+  blockquote { margin: 0; white-space: pre-line; font-size: .98rem; line-height: 1.5; }
+  figcaption { direction: ltr; display: flex; align-items: center; gap: 4px; font-size: .75rem; color: #667781; }
+  figcaption svg { color: #53bdeb; }
+  .wa-empty { height: 38px; width: 46%; background: #fff; border-radius: 12px; box-shadow: 0 1px 1px rgb(11 20 26 / .13); }
+  .wa-empty-out { width: 58%; justify-self: end; background: #d9fdd3; }
+  .wa-dots { display: flex; justify-content: center; }
+  .wa-dots button { width: 24px; height: 24px; border: 0; padding: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+  .wa-dots button::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: rgb(11 35 84 / .25); }
+  .wa-dots button[aria-current="true"]::before { background: var(--navy-h); }
 }
 
 /* ── why the business gets stuck ── */

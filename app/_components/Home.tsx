@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { HOME } from "../_content/home";
 import { REGISTER_URL } from "../_content/content";
 import { BookDialog } from "./BookDialog";
+import { CustomerQuotes } from "./CustomerQuotes";
 import { NavTabs } from "./NavTabs";
 import { SystemDiagram } from "./SystemDiagram";
 
@@ -92,14 +93,7 @@ export function Home() {
               </p>
             </div>
 
-            <aside className="familiar" aria-label={c.hero.familiar.title}>
-              <h2>{c.hero.familiar.title}</h2>
-              <ul>
-                {c.hero.familiar.points.map((t) => (
-                  <li key={t}>{t}</li>
-                ))}
-              </ul>
-            </aside>
+            <CustomerQuotes c={c.hero.quotes} />
           </div>
         </section>
 
